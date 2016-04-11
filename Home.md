@@ -21,8 +21,8 @@ Nginx 1.6.3 + Laravel 5 + MongoDB + Redis
 > [Use Github EZ](https://desktop.github.com/)
 
 ### [如何在服务器上进行开发](https://github.com/ApeLyn/Tail/wiki/%E5%A6%82%E4%BD%95%E7%99%BB%E5%BD%95%E5%BC%80%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8)
-### [编写你的第一个页面]
-(https://github.com/ApeLyn/Tail/wiki/%E5%BC%80%E5%8F%91%E4%BD%A0%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E7%BD%91%E9%A1%B5)
+
+### [编写你的第一个页面](https://github.com/ApeLyn/Tail/wiki/%E5%BC%80%E5%8F%91%E4%BD%A0%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E7%BD%91%E9%A1%B5)
 
 ### PhpStorm
 
