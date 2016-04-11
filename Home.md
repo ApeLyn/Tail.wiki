@@ -28,4 +28,6 @@ Nginx 1.6.3 + Laravel 5 + MongoDB + Redis
 ![image](http://7xq64h.com1.z0.glb.clouddn.com/git.png)
 
 
-To be continued....
+具体配置如上(UserName和password见### [如何在服务器上进行开发](https://github.com/ApeLyn/Tail/wiki/%E5%A6%82%E4%BD%95%E7%99%BB%E5%BD%95%E5%BC%80%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8))
+
+自此，你每在PHPSTORM里做更改，代码都会实时同步到服务器上。浏览网页可以看到相应效果~
